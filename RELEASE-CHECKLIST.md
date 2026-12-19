@@ -1,0 +1,11 @@
+# Before publishing
+- [x] Include license, README, startup and security notices.
+- [x] Explain no built-in computer control and chat UI button limitations.
+- [x] Permission-first and explicit per-stage approval instructions.
+- [x] Mark indexed URLs as source pointers, not CAD downloads.
+- [ ] Personally run an end-to-end Claude + CAD import test (not yet done).
+- [ ] Verify product catalog coverage and exact CAD download links (incomplete).
+- [ ] Confirm legal status of any third-party CAD before redistributing (none bundled here).
+- [ ] Confirm any real 2027 FRC rules against FIRST's official publications.
+- [x] Maintainer: Deniz (@denizmakesit). README avoids hard-coded repository URLs.
+- [x] README with setup paths, phase table, tool commands and limits; hero image in docs/; CI runs tests on every push.

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+outputs/*
+!outputs/README.md
+!outputs/cad-acquisition-ledger.csv
+*.step
+*.stp
+*.sldprt
+*.sldasm
+*.zip
